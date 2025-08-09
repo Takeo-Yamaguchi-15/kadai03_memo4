@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>タスク管理</title>
+  <link rel="stylesheet" href="./css/kanban.css">
+</head>
+<body>
+  <h1>タスク管理</h1>
+
+  <div class="input-area">
+    <input id="taskInput" placeholder="新しいタスクを入力…">
+    <button id="addBtn">追加</button>
+  </div>
+
+  <div class="board">
+    <div class="column" data-col="backlog"><h2>Backlog</h2></div>
+    <div class="column" data-col="doing"><h2>Doing</h2></div>
+    <div class="column" data-col="done"><h2>Done</h2></div>
+  </div>
+
+  <script src="./js/kanban.js"></script>
+</body>
+</html>

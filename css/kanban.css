@@ -1,0 +1,57 @@
+/* 共通リセット */
+* { box-sizing: border-box; 
+    font-family: sans-serif; 
+}
+
+body { margin: 0; 
+    padding: 20px; 
+    background: #f6f8fa; 
+}
+
+h1 { margin: 0 0 12px; 
+}
+
+/* 入力エリア */
+.input-area { display: flex; 
+    gap: 8px; 
+    margin-bottom: 16px; 
+}
+#taskInput { flex: 1; 
+    padding: 8px; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+}
+
+#addBtn { padding: 8px 12px; 
+    border: 0; 
+    background: #2d8cf0; color: #fff;
+    border-radius: 4px; 
+    cursor: pointer; 
+}
+
+#addBtn:hover { opacity: .9; 
+}
+
+/* ボードとカード */
+.board { display: flex; 
+    gap: 12px; 
+    overflow-x: auto; 
+}
+
+.column { flex: 1; 
+    min-width: 200px; 
+    padding: 10px; 
+    background: #fff;
+    border-radius: 6px; 
+    box-shadow: 0 2px 4px rgba(0,0,0,.1); 
+}
+
+.column h2 { text-align: center; 
+    margin: 0 0 10px; 
+}
+
+.card { margin: 0 0 8px; 
+    padding: 6px; 
+    background: #fffbf0;
+    border-radius: 4px; cursor: grab; 
+}
